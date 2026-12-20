@@ -180,7 +180,8 @@ int main()
 
 ```
 # Output:
-<img width="1920" height="1080" alt="M6 2" src="https://github.com/user-attachments/assets/c449f00c-e734-4db3-bc7c-e86c1e641d09" />
+<img width="1920" height="1080" alt="M6 2" src="https://github.com/user-attachments/assets/4aee60b3-efa7-4814-bca4-d2518d3ddddf" />
+
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -227,125 +228,6 @@ Thus, the program was implemented and executed successfully, and the required ou
 ## Program:
 ```c
 
-
-#include <stdio.h>
-
-int add(int a, int b)
-{
-    return a + b;
-}
-
-int subtract(int a, int b)
-{
-    return a - b;
-}
-
-int multiply(int a, int b)
-{
-    return a * b;
-}
-
-int divide(int a, int b)
-{
-    return a / b;
-}
-
-int main()
-{
-    int a, b, choice;
-    int (*fp)(int, int);
-
-    printf("Enter two integers: ");
-    scanf("%d %d", &a, &b);
-
-    printf("\n1. Addition");
-    printf("\n2. Subtraction");
-    printf("\n3. Multiplication");
-    printf("\n4. Division");
-
-    printf("\nEnter your choice: ");
-    scanf("%d", &choice);
-
-    switch (choice)
-    {
-        case 1:
-            fp = add;
-            break;
-
-        case 2:
-            fp = subtract;
-            break;
-
-        case 3:
-            fp = multiply;
-            break;
-
-        case 4:
-            if (b == 0)
-            {
-                printf("Division by zero is not possible");
-                return 0;
-            }
-            fp = divide;
-            break;
-
-        default:
-            printf("Invalid choice");
-            return 0;
-    }
-
-    printf("Result = %d", fp(a, b));
-
-    return 0;
-}
-
-```
-# Output:
-<img width="1920" height="1080" alt="M6 2" src="https://github.com/user-attachments/assets/0b1e4bd2-339c-490f-843f-c82fc6a3054e" />
-
-# Result: 
-Thus, the program was implemented and executed successfully, and the required output was obtained.
-
-
-# 19AI304-Fundamentals-of-C-Programming-2025-Odd-M6
-# IAPR-6- Module 6 - FoC
-# Ex.No:29
-  Create the C program to calculate the present age of a person by passing structure as a reference.
-# Date : 11/12/2026
-# Aim:
-  To create a C program that uses a structure to store the current date and birth date, and to calculate the person’s present age in years, months, and days by passing the structure as a reference.
-# Algorithm:
-### Step 1:
-  Start
-### Step 2: 
-  Include the standard input-output library: #include<stdio.h>.
-### Step 3:
-  Define a structure named `date` with members to store:  
-  - Current date (`c_date`, `c_month`, `c_year`)  
-  - Birth date (`b_date`, `b_month`, `b_year`)  
-  - Calculated age (`cal_date`, `cal_month`, `cal_year`)
-### Step 4:
-  Initialize a structure variable with the current date and birth date values.
-### Step 5:
-  Pass the structure variable to a function `findAge()` by reference.
-### Step 6:
-  Inside `findAge()`:  
-  - a. Declare an integer array `month[]` to store the number of days in each month.  
-  - b. If the birth date is greater than the current date:  
-     - Add the number of days of the previous month to the current date.  
-     - Decrease the current month by 1.  
-  - c. If the birth month is greater than the current month:  
-     - Decrease the current year by 1.  
-     - Add 12 to the current month.  
-  - d. Calculate the age in days, months, and years by subtracting the corresponding birth values from the current values.
-### Step 7:
-  Return the structure pointer containing the calculated age.
-### Step 8:
-  Display the calculated age (years, months, and days) in the `main` function.
-### Step 9:
-  Stop
-## Program:
-```c
 
 #include <stdio.h>
 
@@ -402,43 +284,52 @@ int main()
     return 0;
 }
 
+
+
 ```
 # Output:
-<img width="1920" height="1080" alt="M6 D" src="https://github.com/user-attachments/assets/e47a3d80-5c4f-4926-be65-23a181e13af6" />
+<img width="1920" height="1080" alt="M6 D" src="https://github.com/user-attachments/assets/9c8869ae-09ca-46f6-b1bd-4dfc1f0741c3" />
 
-# Result: 
+
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd-M6
 # IAPR-6- Module 6 - FoC
-# Ex.No:30
-  Build a C program to demonstrate the use of a pointer to a union. Store an integer value in a union, access it using a union pointer, and display it as both an integer and a character.
+# Ex.No:29
+  Create the C program to calculate the present age of a person by passing structure as a reference.
 # Date : 11/12/2026
 # Aim:
-  To build a program in C that uses a pointer to a union to store an integer value and display it in both integer and character format.
+  To create a C program that uses a structure to store the current date and birth date, and to calculate the person’s present age in years, months, and days by passing the structure as a reference.
 # Algorithm:
 ### Step 1:
   Start
 ### Step 2: 
   Include the standard input-output library: #include<stdio.h>.
 ### Step 3:
-  Define a union `abc` with the following members:  
-  - `int a`  
-  - `char b`
+  Define a structure named `date` with members to store:  
+  - Current date (`c_date`, `c_month`, `c_year`)  
+  - Birth date (`b_date`, `b_month`, `b_year`)  
+  - Calculated age (`cal_date`, `cal_month`, `cal_year`)
 ### Step 4:
-  Declare a union variable `var` of type `abc`.
+  Initialize a structure variable with the current date and birth date values.
 ### Step 5:
-  Declare a pointer `ptr` of type `union abc*`.
+  Pass the structure variable to a function `findAge()` by reference.
 ### Step 6:
-  Assign the address of `var` to `ptr`.
+  Inside `findAge()`:  
+  - a. Declare an integer array `month[]` to store the number of days in each month.  
+  - b. If the birth date is greater than the current date:  
+     - Add the number of days of the previous month to the current date.  
+     - Decrease the current month by 1.  
+  - c. If the birth month is greater than the current month:  
+     - Decrease the current year by 1.  
+     - Add 12 to the current month.  
+  - d. Calculate the age in days, months, and years by subtracting the corresponding birth values from the current values.
 ### Step 7:
-  Store an integer value (e.g., 90) in `var.a`.
+  Return the structure pointer containing the calculated age.
 ### Step 8:
-  Access and print the value of `a` using the pointer `ptr` in integer format.
+  Display the calculated age (years, months, and days) in the `main` function.
 ### Step 9:
-  Access and print the same value using the pointer `ptr` in character format.
-### Step 10:
   Stop
 ## Program:
 ```c
@@ -488,9 +379,79 @@ int main()
     return 0;
 }
 
+
 ```
 # Output:
-<img width="1920" height="1080" alt="M6 E" src="https://github.com/user-attachments/assets/b96d6825-ddd0-43a8-9f5e-76cd7906dfd6" />
+<img width="1920" height="1080" alt="M6 D" src="https://github.com/user-attachments/assets/e47a3d80-5c4f-4926-be65-23a181e13af6" />
+
+# Result: 
+Thus, the program was implemented and executed successfully, and the required output was obtained.
+
+
+# 19AI304-Fundamentals-of-C-Programming-2025-Odd-M6
+# IAPR-6- Module 6 - FoC
+# Ex.No:30
+  Build a C program to demonstrate the use of a pointer to a union. Store an integer value in a union, access it using a union pointer, and display it as both an integer and a character.
+# Date : 11/12/2026
+# Aim:
+  To build a program in C that uses a pointer to a union to store an integer value and display it in both integer and character format.
+# Algorithm:
+### Step 1:
+  Start
+### Step 2: 
+  Include the standard input-output library: #include<stdio.h>.
+### Step 3:
+  Define a union `abc` with the following members:  
+  - `int a`  
+  - `char b`
+### Step 4:
+  Declare a union variable `var` of type `abc`.
+### Step 5:
+  Declare a pointer `ptr` of type `union abc*`.
+### Step 6:
+  Assign the address of `var` to `ptr`.
+### Step 7:
+  Store an integer value (e.g., 90) in `var.a`.
+### Step 8:
+  Access and print the value of `a` using the pointer `ptr` in integer format.
+### Step 9:
+  Access and print the same value using the pointer `ptr` in character format.
+### Step 10:
+  Stop
+## Program:
+```c
+
+
+
+#include <stdio.h>
+
+union Data
+{
+    int num;
+};
+
+int main()
+{
+    union Data d;
+    union Data *ptr;
+
+    ptr = &d;
+
+    printf("Enter an integer: ");
+    scanf("%d", &ptr->num);
+
+    printf("\nInteger value = %d", ptr->num);
+
+    printf("\nCharacter value = %c", (char)ptr->num);
+
+    return 0;
+}
+
+
+
+```
+# Output:
+<img width="1920" height="1080" alt="M6 E" src="https://github.com/user-attachments/assets/a8d9a5ed-8aaa-4302-8904-00ffaf50e3e9" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
