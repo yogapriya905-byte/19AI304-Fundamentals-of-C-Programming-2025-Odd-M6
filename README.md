@@ -382,7 +382,8 @@ int main()
 
 ```
 # Output:
-<img width="1920" height="1080" alt="M6 D" src="https://github.com/user-attachments/assets/e47a3d80-5c4f-4926-be65-23a181e13af6" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-20 111936" src="https://github.com/user-attachments/assets/b80677d9-e572-4ddd-978f-95bde711ffe3" />
+
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
